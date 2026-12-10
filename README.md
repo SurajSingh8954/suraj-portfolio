@@ -2,7 +2,7 @@
 
 Welcome to my personal developer portfolio! This website showcases my technical skills, projects, and journey as a developer.
 
-🌐 **Live Website:** [Visit My Portfolio](YOUR_VERCEL_URL)
+🌐 **Live Website:**  https://suraj-portfolio-azure-kappa.vercel.app/
 
 ---
 
