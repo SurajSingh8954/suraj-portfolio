@@ -1,16 +1,75 @@
-# React + Vite
+# 🚀 Suraj Singh | Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal developer portfolio! This website showcases my technical skills, projects, and journey as a developer.
 
-Currently, two official plugins are available:
+🌐 **Live Website:** [Visit My Portfolio](YOUR_VERCEL_URL)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 👨‍💻 About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Hi, I'm **Suraj Singh**, a BCA student and aspiring Backend Developer passionate about building web applications and solving real-world problems through technology.
 
-## Expanding the Oxlint configuration
+- 🎓 BCA Student (2024–2027)
+- 💻 Interested in Backend Development
+- 🌱 Currently learning Node.js, Express.js and MongoDB
+- 🚀 Passionate about building practical projects
+- 🎯 Goal: Become a professional Backend Developer
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, JavaScript, HTML5, CSS3
+- **Build Tool:** Vite
+- **Tools:** Git, GitHub, VS Code
+- **Deployment:** Vercel
+
+---
+
+## ✨ Features
+
+- Responsive design
+- Modern and clean user interface
+- About Me section
+- Technical skills showcase
+- Projects portfolio
+- Contact information
+- Direct links to GitHub and social profiles
+
+---
+
+## 📂 Project Structure
+
+```text
+suraj-portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 🌐 Deployment
+
+This portfolio is deployed using **Vercel**.
+
+Every new push to the connected GitHub repository can automatically trigger a new deployment.
+
+---
+
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+⭐ If you like my portfolio, feel free to explore my projects and connect with me!
+
+**Made with ❤️ by Suraj Singh**
